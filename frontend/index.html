@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="La Bella Cucina – Authentic Italian fine dining. Savor handcrafted pasta, premium seafood, and wagyu perfection." />
+  <title>La Bella Cucina – Fine Italian Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="site-header">
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="La Bella Cucina Home">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">La Bella Cucina</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-i18n="navHome">Home</a></li>
+        <li><a href="menu.html" class="nav-link" data-i18n="navMenu">Menu</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="navContact">Contact</a></li>
+      </ul>
+
+      <!-- Language toggle: shows flag of language to switch TO -->
+      <button id="lang-toggle" class="lang-btn" aria-label="Switch to Italian" data-next-lang="it">🇮🇹 IT</button>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home" aria-label="Hero section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="heroEyebrow">Est. 1987 · Milan</p>
+        <h1 class="hero-title">La Bella Cucina</h1>
+        <p class="hero-tagline" data-i18n="heroTagline">Where every dish tells a story of passion, tradition &amp;
+          craft.</p>
+        <div class="hero-cta">
+          <a href="menu.html" class="btn btn-primary" id="hero-menu-btn" data-i18n="heroCta1">View Menu</a>
+          <a href="#about" class="btn btn-outline" data-i18n="heroCta2">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <span class="scroll-text" data-i18n="scrollText">Scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about" aria-label="About section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-wrap">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+              alt="Elegant interior of La Bella Cucina" class="about-img" loading="lazy" />
+            <div class="about-img-badge">
+              <span class="badge-number">35+</span>
+              <span class="badge-label" data-i18n="aboutBadgeLabel">Years of Excellence</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-label" data-i18n="aboutLabel">Our Story</span>
+            <h2 class="section-title" data-i18n="aboutTitle">A Legacy Rooted in Italian Tradition</h2>
+            <p class="about-text" data-i18n="aboutText1">Born in the sun-drenched hills of Tuscany, La Bella Cucina was
+              founded in 1987 by Chef Marco Rossi with a singular mission — to bring the soul of Italian cooking to
+              every table.</p>
+            <p class="about-text" data-i18n="aboutText2">Each plate is a hand-crafted expression of love and mastery,
+              developed over decades of culinary artistry. Whether you're celebrating a milestone or craving an
+              extraordinary evening, our team is honored to be part of your story.</p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number">12</span>
+                <span class="stat-label" data-i18n="stat1Label">Signature Dishes</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">3</span>
+                <span class="stat-label" data-i18n="stat2Label">Award Wins</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">50K+</span>
+                <span class="stat-label" data-i18n="stat3Label">Happy Guests</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED DISHES ===== -->
+    <section class="dishes" id="dishes" aria-label="Featured dishes">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-i18n="dishesLabel">Chef's Selection</span>
+          <h2 class="section-title" data-i18n="dishesTitle">Signature Dishes</h2>
+          <p class="section-subtitle" data-i18n="dishesSubtitle">Timeless recipes elevated with the finest ingredients
+            and modern artistry.</p>
+        </div>
+
+        <div class="dishes-grid">
+          <article class="dish-card" id="dish-pasta">
+            <div class="dish-img-wrap">
+              <img src="assets/images/dish-pasta.png" alt="Truffle Tagliatelle" class="dish-img" loading="lazy" />
+              <span class="dish-badge">Chef's Pick</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-header">
+                <h3 class="dish-name">Truffle Tagliatelle</h3>
+                <span class="dish-price">$42</span>
+              </div>
+              <p class="dish-desc">Hand-rolled egg pasta ribbons bathed in a velvety black truffle cream, finished with
+                aged Parmigiano-Reggiano.</p>
+              <span class="dish-tag">Pasta · Vegetarian Option</span>
+            </div>
+          </article>
+
+          <article class="dish-card" id="dish-branzino">
+            <div class="dish-img-wrap">
+              <img src="assets/images/dish-branzino.png" alt="Pan-Seared Branzino" class="dish-img" loading="lazy" />
+              <span class="dish-badge">Seasonal</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-header">
+                <h3 class="dish-name">Pan-Seared Branzino</h3>
+                <span class="dish-price">$56</span>
+              </div>
+              <p class="dish-desc">Crispy-skin Mediterranean sea bass over roasted cherry tomatoes and asparagus,
+                finished with a bright lemon-caper beurre blanc.</p>
+              <span class="dish-tag">Seafood · Gluten-Free</span>
+            </div>
+          </article>
+
+          <article class="dish-card" id="dish-wagyu">
+            <div class="dish-img-wrap">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Wagyu Tenderloin"
+                class="dish-img" loading="lazy" />
+              <span class="dish-badge">Signature</span>
+            </div>
+            <div class="dish-body">
+              <div class="dish-header">
+                <h3 class="dish-name">Wagyu Tenderloin</h3>
+                <span class="dish-price">$89</span>
+              </div>
+              <p class="dish-desc">A4 Wagyu beef cooked to perfection, glazed with a Barolo wine reduction, accompanied
+                by truffle-scented potato gratin.</p>
+              <span class="dish-tag">Beef · Signature</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="dishes-cta">
+          <a href="menu.html" class="btn btn-primary" id="dishes-menu-btn" data-i18n="dishesCtaText">Explore Full
+            Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="gallery" id="gallery" aria-label="Food gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-i18n="galleryLabel">Visual Feast</span>
+          <h2 class="section-title" data-i18n="galleryTitle">Our Signature Dishes</h2>
+          <p class="section-subtitle" data-i18n="gallerySubtitle">A glimpse into the artistry on every plate.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item" style="--span:2">
+            <img src="assets/images/dish-pasta.png" alt="Truffle Tagliatelle" loading="lazy" />
+            <div class="gallery-overlay"><span>Truffle Tagliatelle</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/dish-branzino.png" alt="Pan-Seared Branzino" loading="lazy" />
+            <div class="gallery-overlay"><span>Pan-Seared Branzino</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80" alt="Wagyu Tenderloin"
+              loading="lazy" />
+            <div class="gallery-overlay"><span>Wagyu Tenderloin</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=700&q=80" alt="Barolo Risotto"
+              loading="lazy" />
+            <div class="gallery-overlay"><span>Barolo Risotto</span></div>
+          </div>
+          <div class="gallery-item" style="--span:2">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="La Bella Cucina"
+              loading="lazy" />
+            <div class="gallery-overlay"><span>La Bella Cucina</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=700&q=80" alt="Tiramisù Classico"
+              loading="lazy" />
+            <div class="gallery-overlay"><span>Tiramisù Classico</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=700&q=80" alt="Burrata con Pomodori"
+              loading="lazy" />
+            <div class="gallery-overlay"><span>Burrata con Pomodori</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact" aria-label="Contact information">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-i18n="contactLabel">Find Us</span>
+          <h2 class="section-title" data-i18n="contactTitle">Visit &amp; Connect</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card" id="contact-address">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <h3 class="contact-card-title" data-i18n="contactCard1Title">Address</h3>
+            <p class="contact-info">14 Via Montenapoleone</p>
+            <p class="contact-info">Milan, Italy 20121</p>
+          </div>
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-icon" aria-hidden="true">📞</div>
+            <h3 class="contact-card-title" data-i18n="contactCard2Title">Reservations</h3>
+            <a href="tel:+390276543210" class="contact-info contact-link">+39 02 7654 3210</a>
+            <p class="contact-info contact-sub" data-i18n="contactCard2Sub">Call or WhatsApp</p>
+          </div>
+          <div class="contact-card" id="contact-email">
+            <div class="contact-icon" aria-hidden="true">✉️</div>
+            <h3 class="contact-card-title" data-i18n="contactCard3Title">Email Us</h3>
+            <a href="mailto:hello@labellacucina.it" class="contact-info contact-link">hello@labellacucina.it</a>
+            <p class="contact-info contact-sub" data-i18n="contactCard3Sub">We reply within 24 hrs</p>
+          </div>
+          <div class="contact-card" id="contact-hours">
+            <div class="contact-icon" aria-hidden="true">🕐</div>
+            <h3 class="contact-card-title" data-i18n="contactCard4Title">Opening Hours</h3>
+            <p class="contact-info" data-i18n="hoursWeekday">Mon – Fri: 12:00 – 15:00 &amp; 18:00 – 23:00</p>
+            <p class="contact-info" data-i18n="hoursWeekend">Sat – Sun: 12:00 – 23:30</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+          <div class="contact-form-header">
+            <span class="section-label" data-i18n="formLabel">Send a Message</span>
+            <h3 class="contact-form-title" data-i18n="formTitle">Make a Reservation or Enquiry</h3>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="cf-name"><span data-i18n="labelName">Full Name</span> <span class="req">*</span></label>
+              <input type="text" id="cf-name" name="name" data-i18n-ph="phName" placeholder="e.g. Marco Rossi"
+                autocomplete="name" />
+              <span class="form-error" id="cf-name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="cf-email"><span data-i18n="labelEmail">Email Address</span> <span class="req">*</span></label>
+              <input type="email" id="cf-email" name="email" data-i18n-ph="phEmail" placeholder="you@example.com"
+                autocomplete="email" />
+              <span class="form-error" id="cf-email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="cf-phone"><span data-i18n="labelPhone">Phone Number</span></label>
+              <input type="tel" id="cf-phone" name="phone" data-i18n-ph="phPhone" placeholder="+39 02 1234 5678"
+                autocomplete="tel" />
+              <span class="form-error" id="cf-phone-error"></span>
+            </div>
+            <div class="form-group form-group--full">
+              <label for="cf-message"><span data-i18n="labelMsg">Message</span> <span class="req">*</span></label>
+              <textarea id="cf-message" name="message" rows="5" data-i18n-ph="phMsg"
+                placeholder="I would like to book a table..."></textarea>
+              <span class="form-error" id="cf-message-error"></span>
+            </div>
+            <div class="form-group form-group--full form-submit">
+              <button type="submit" class="btn btn-primary" id="form-submit-btn" data-i18n="formSubmit">Send
+                Message</button>
+            </div>
+          </form>
+
+          <div id="form-success" class="form-success" style="display:none;">
+            <div class="form-success-icon">✦</div>
+            <h4 data-i18n="successTitle">Thank you!</h4>
+            <p data-i18n="successMsg">Your message has been received. We'll be in touch within 24 hours.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">✦</span>
+          <span class="footer-name">La Bella Cucina</span>
+          <p class="footer-tagline" data-i18n="footerTagline">Authentic Italian cuisine since 1987.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home" class="footer-link" data-i18n="footerHome">Home</a>
+          <a href="menu.html" class="footer-link" data-i18n="footerMenu">Menu</a>
+          <a href="#about" class="footer-link" data-i18n="footerAbout">About</a>
+          <a href="#contact" class="footer-link" data-i18n="footerContact">Contact</a>
+        </nav>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" class="social-btn" aria-label="Instagram" id="social-instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook" id="social-facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Twitter / X" id="social-twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+            </svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="TripAdvisor" id="social-tripadvisor">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <hr class="footer-divider" />
+        <p class="copyright">
+          &copy; <span id="year"></span> La Bella Cucina. <span data-i18n="copyright">All rights reserved. Crafted with
+            ♥ in Milan.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/7980356513?text=Hello%2C%20I%20would%20like%20to%20place%20an%20order/reserve%20a%20table."
+    class="whatsapp-fab" id="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+    </svg>
+  </a>
+
+  <!-- lang.js MUST be loaded before script.js -->
+  <script src="lang.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
