@@ -170,7 +170,7 @@ const menuItems = [
       en: "Traditional recipe with Savoiardi, mascarpone cream, espresso & Marsala.",
       it: "Ricetta tradizionale con Savoiardi, crema al mascarpone, espresso e Marsala."
     },
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHu9R7wG226758Lz_x9QnFqY_j_bQeFwN67g&s",
+    image: "https://plus.unsplash.com/premium_photo-1716152295675-595f7a5a1d54?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     badge: { en: "Best Seller", it: "Il più richiesto" }
   },
   {
