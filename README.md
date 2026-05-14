@@ -20,6 +20,10 @@ A modern and responsive restaurant ordering website built using HTML, CSS, and J
 - Vanilla JavaScript
 - WhatsApp API
 
+## 🔗 Live Demo
+
+https://click2dine.netlify.app/
+
 ## 📁 Project Structure
 
 ```bash
